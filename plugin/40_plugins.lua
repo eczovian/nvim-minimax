@@ -142,6 +142,7 @@ end)
 
 -- Completion & Snippets ============================================================
 now_if_args(function()
+  add({Config.gh("rafamadriz/friendly-snippets")})
   add({ { src = Config.gh("L3MON4D3/LuaSnip"), version = vim.version.range("2.*") } })
   require("luasnip").setup({})
   require("luasnip.loaders.from_vscode").lazy_load()

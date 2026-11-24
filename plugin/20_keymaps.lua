@@ -135,7 +135,7 @@ local pick_workspace_symbols_live = '<Cmd>Pick lsp scope="workspace_symbol_live"
 
 nmap_leader('s/', '<Cmd>Pick history scope="/"<CR>',            '"/" history')
 nmap_leader('s:', '<Cmd>Pick history scope=":"<CR>',            '":" history')
-nmap_leader('sb', '<Cmd>Pick buffers<CR>',                      'Buffers')
+nmap_leader('<Leader>', '<Cmd>Pick buffers<CR>',                      'Buffers')
 nmap_leader('sd', '<Cmd>Pick diagnostic scope="all"<CR>',       'Diagnostic workspace')
 nmap_leader('sD', '<Cmd>Pick diagnostic scope="current"<CR>',   'Diagnostic buffer')
 nmap_leader('sf', '<Cmd>Pick files<CR>',                        'Files')
@@ -144,7 +144,7 @@ nmap_leader('sG', '<Cmd>Pick grep pattern="<cword>"<CR>',       'Grep current wo
 nmap_leader('sh', '<Cmd>Pick help<CR>',                         'Help tags')
 nmap_leader('sH', '<Cmd>Pick hl_groups<CR>',                    'Highlight groups')
 nmap_leader('sl', '<Cmd>Pick buf_lines scope="all"<CR>',        'Lines (all)')
-nmap_leader('sL', '<Cmd>Pick buf_lines scope="current"<CR>',    'Lines (buf)')
+nmap_leader('/', '<Cmd>Pick buf_lines scope="current"<CR>',    'Lines (buf)')
 nmap_leader('sr', '<Cmd>Pick resume<CR>',                       'Resume')
 nmap_leader('sR', '<Cmd>Pick lsp scope="references"<CR>',       'References (LSP)')
 nmap_leader('ss', pick_workspace_symbols_live,                  'Symbols workspace (live)')
