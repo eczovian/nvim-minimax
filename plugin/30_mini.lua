@@ -458,10 +458,10 @@ later(function()
     highlighters = {
       -- Highlight a fixed set of common words. Will be highlighted in any place,
       -- not like "only in comments".
-      fix = hi_words({ "FIX", "Fix", "fix" }, "MiniHipatternsFixme"),
-      hack = hi_words({ "HACK", "Hack", "hack" }, "MiniHipatternsHack"),
-      todo = hi_words({ "TODO", "Todo", "todo" }, "MiniHipatternsTodo"),
-      note = hi_words({ "NOTE", "Note", "note" }, "MiniHipatternsNote"),
+      fix = hi_words({ "FIX","FIXME" }, "MiniHipatternsFixme"),
+      hack = hi_words({ "HACK" }, "MiniHipatternsHack"),
+      todo = hi_words({ "TODO" }, "MiniHipatternsTodo"),
+      note = hi_words({ "NOTE" }, "MiniHipatternsNote"),
 
       -- Highlight hex color string (#aabbcc) with that color as a background
       hex_color = hipatterns.gen_highlighter.hex_color(),
