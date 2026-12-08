@@ -229,8 +229,8 @@ vim.keymap.set('n', '<Esc>', '<cmd>nohlsearch<CR>')
 
 
 -- Bindings for the mini files buffer
--- Bind 'S' to open in vertical split and
--- Bind 'B' to open in horizontal split
+-- Bind 'Z' to open in vertical split and
+-- Bind 'S' to open in horizontal split
 local map_split = function(buf_id, lhs, direction, close_explorer)
   local rhs = function()
     -- Make new window and set it as target
