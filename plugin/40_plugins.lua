@@ -63,6 +63,7 @@ now_if_args(function()
     -- - Visit 'SUPPORTED_LANGUAGES.md' file at
     --   https://github.com/nvim-treesitter/nvim-treesitter/blob/main
   }
+  local full_languages = vim.list_extend(vim.deepcopy(languages), require("nvim-treesitter").get_installed())
   local isnt_installed = function(lang)
     return #vim.api.nvim_get_runtime_file("parser/" .. lang .. ".*", false) == 0
   end
@@ -73,7 +74,7 @@ now_if_args(function()
 
   -- Enable tree-sitter after opening a file for a target language
   local filetypes = {}
-  for _, lang in ipairs(languages) do
+  for _, lang in ipairs(full_languages) do
     for _, ft in ipairs(vim.treesitter.language.get_filetypes(lang)) do
       table.insert(filetypes, ft)
     end
