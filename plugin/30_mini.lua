@@ -81,7 +81,16 @@ end)
 -- See also:
 -- - `:h MiniNotify.config` for some of common configuration examples.
 now(function()
-  require("mini.notify").setup()
+  require("mini.notify").setup({
+    content = {
+      sort = function(notif_arr)
+        local filtered= vim.tbl_filter(function (notif)
+          return notif.msg ~= "No information available"
+        end, notif_arr)
+        return MiniNotify.default_sort(filtered)
+      end,
+    }
+  })
 end)
 
 -- Session management. A thin wrapper around `:h mksession` that consistently
