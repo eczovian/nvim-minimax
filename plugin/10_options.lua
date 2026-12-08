@@ -27,7 +27,8 @@ vim.o.mousescroll = 'ver:25,hor:6' -- Customize mouse scroll
 vim.o.switchbuf   = 'usetab'       -- Use already opened buffers when switching
 vim.o.undofile    = true           -- Enable persistent undo
 
-vim.o.shada = "'100,<50,s10,:1000,/100,@100,h" -- Limit ShaDa file (for startup)
+vim.o.shada       = "'100,<50,s10,:1000,/100,@100,h" -- Limit ShaDa file (for startup)
+vim.o.confirm     = true
 
 -- UI =========================================================================
 vim.o.breakindent    = true       -- Indent wrapped lines to match line start
@@ -51,6 +52,7 @@ vim.o.splitright     = true       -- Vertical splits will be to the right
 vim.o.winborder      = 'single'   -- Use border in floating windows
 vim.o.wrap           = true       -- Don't visually wrap lines (toggle with \w)
 vim.o.inccommand     = 'split'    -- Open buffer with search replace preview
+vim.opt.cmdheight    = 0          -- Leave one line for cmdline so search doesnt occlude statusline
 
 vim.o.cursorlineopt  = 'screenline,number' -- Show cursor line per screen line
 
@@ -87,9 +89,11 @@ vim.o.iskeyword = '@,48-57,_,192-255,-' -- Treat dash as `word` textobject part
 vim.o.formatlistpat = [[^\s*[0-9\-\+\*]\+[\.\)]*\s\+]]
 
 -- Built-in completion
-vim.o.complete        = '.,w,b,kspell'                  -- Use less sources
-vim.o.completeopt     = 'menuone,noselect,fuzzy,nosort' -- Use custom behavior
-vim.o.completetimeout = 100                             -- Limit sources delay
+vim.o.complete               = '.,w,b,kspell'                  -- Use less sources
+vim.o.completeopt            = 'menuone,noselect,fuzzy,nosort' -- Use custom behavior
+vim.o.completetimeout        = 100                             -- Limit sources delay
+vim.o.autocomplete           = false                           -- disable native complete
+vim.g.minicompletion_disable = true                            -- disable mini complete
 
 -- Autocommands ===============================================================
 
