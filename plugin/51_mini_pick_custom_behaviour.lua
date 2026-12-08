@@ -338,7 +338,7 @@ local pick_keymaps = function()
     end
   end
 
-  for _, mode in pairs({ "n", "v" }) do
+  for _, mode in pairs({ "n", "v", "i" }) do
     local global = vim.api.nvim_get_keymap(mode)
     local buf_local = vim.api.nvim_buf_get_keymap(0, mode)
     extract_keymaps(global, false)
